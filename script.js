@@ -150,15 +150,20 @@ function instantScroll(y) { window.scrollTo({top:y,left:0,behavior:'instant'}); 
 function openWorld(w) {
   homeScroll = window.scrollY;
   const home = $('#home'), world = $('#world'); home.classList.add('hidden'); world.classList.remove('hidden');
-  const back = button('back','← Все миры',() => {
+  const back = button('back','',() => {
     world.classList.add('hidden'); home.classList.remove('hidden'); instantScroll(homeScroll); homeTile?.focus({preventScroll:true});
   }); back.id = 'back';
+  const arrow = document.createElementNS('http://www.w3.org/2000/svg','svg');
+  arrow.setAttribute('viewBox','0 0 24 24'); arrow.setAttribute('aria-hidden','true'); arrow.setAttribute('focusable','false');
+  const line = document.createElementNS('http://www.w3.org/2000/svg','path');
+  line.setAttribute('d','M20 12H4M10 6L4 12L10 18'); line.setAttribute('fill','none'); line.setAttribute('stroke','currentColor'); line.setAttribute('stroke-width','1.6'); line.setAttribute('stroke-linecap','round'); line.setAttribute('stroke-linejoin','round');
+  arrow.append(line); back.append(arrow,el('span','','Все миры'));
   const heading = el('h1','',w.name);
   const top = append(el('div','world-top'),imagePath(w.banner || w.logo)?image(w.banner || w.logo,'','',null):null,append(el('div','wrap'),back,el('div','status',w.status),heading,text(w.description)?el('p','',w.description):null));
   const list = sorted(characters.filter(c=>visible(c)&&c.collectionId===w.id));
   const tiles = el('div','tiles'); tiles.id='charTiles';
   tiles.append(...(list.length?list.map(c=>makeTile(c,false)):[emptyState('В этом разделе пока нет персонажей.')]));
-  const body = append(el('div','wrap world-body'),sectionTitle(w.kind==='series'?'Части проекта':'Персонажи'),list.some(c=>c.demo)?el('p','sample','Имена и состав карточек демонстрационные. Реальные релизы не подтверждаются этим макетом.'):null,tiles,el('footer','','THE RAPTOR CONSPIRACY · Локальная сборка'));
+  const body = append(el('div','wrap world-body'),sectionTitle(w.kind==='series'?'Части проекта':'Персонажи'),list.some(c=>c.demo)?el('p','sample','Имена и состав карточек демонстрационные. Реальные релизы не подтверждаются этим макетом.'):null,tiles,el('footer','','THE RAPTOR CONSPIRACY · Демонстрационная сборка v0.4.1'));
   world.replaceChildren(top,body); instantScroll(0); back.focus({preventScroll:true});
 }
 function action(c) {

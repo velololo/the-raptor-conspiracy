@@ -1068,3 +1068,29 @@ html {
     height: 44px;
   }
 }
+
+/* v0.4.1 — suppress browser tap flash, retain keyboard focus and desktop hover. */
+button, a[href] {
+  -webkit-tap-highlight-color: transparent;
+}
+.tile {
+  -webkit-user-select: none;
+  user-select: none;
+}
+/* Keep the arrow independent of the platform font and aligned with its label. */
+.world-top .back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  max-width: 100%;
+}
+.world-top .back svg {
+  display: block;
+  width: 1.15em;
+  height: 1.15em;
+  flex: 0 0 auto;
+}
+.world-top .back span {
+  min-width: 0;
+}
