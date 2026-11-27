@@ -1,0 +1,156 @@
+[
+  {
+    "id": "tal-1",
+    "name": "Персонаж Талвирима A",
+    "collectionId": "tal",
+    "status": "released",
+    "cover": "images/covers/talvirim-a.webp",
+    "description": "Пример выпущенной карточки. Имя и ссылка не заданы.",
+    "gallery": [],
+    "order": 10,
+    "demo": true,
+    "links": {
+      "post": null,
+      "card": null
+    }
+  },
+  {
+    "id": "tal-2",
+    "name": "Персонаж Талвирима B",
+    "collectionId": "tal",
+    "status": "released",
+    "cover": "images/covers/talvirim-b.webp",
+    "description": "Пример карточки с сюжетными иллюстрациями.",
+    "gallery": [
+      {
+        "src": "images/galleries/talvirim/sea.webp",
+        "alt": "Сюжетная иллюстрация"
+      },
+      {
+        "src": "images/galleries/talvirim/camp.webp",
+        "alt": "Сюжетная иллюстрация"
+      }
+    ],
+    "order": 20,
+    "demo": true,
+    "links": {
+      "post": null,
+      "card": null
+    }
+  },
+  {
+    "id": "aegis-1",
+    "name": "Персонаж AEGIS A",
+    "collectionId": "aegis",
+    "status": "development",
+    "cover": "images/covers/aegis-a.webp",
+    "description": "Демонстрационная предварительная карточка.",
+    "gallery": [
+      {
+        "src": "images/galleries/aegis/scene-a.webp",
+        "alt": "Сюжетная иллюстрация"
+      }
+    ],
+    "order": 10,
+    "demo": true,
+    "links": {
+      "post": null,
+      "card": null
+    }
+  },
+  {
+    "id": "aegis-2",
+    "name": "Персонаж AEGIS B",
+    "collectionId": "aegis",
+    "status": "development",
+    "cover": "images/covers/aegis-b.webp",
+    "description": "Демонстрационная предварительная карточка.",
+    "gallery": [
+      {
+        "src": "images/galleries/aegis/scene-b.webp",
+        "alt": "Сюжетная иллюстрация"
+      }
+    ],
+    "order": 20,
+    "demo": true,
+    "links": {
+      "post": null,
+      "card": null
+    }
+  },
+  {
+    "id": "oleg-1",
+    "name": "Олег · Часть I",
+    "collectionId": "oleg",
+    "status": "released",
+    "cover": null,
+    "description": "Демонстрационная запись.",
+    "gallery": [],
+    "order": 10,
+    "demo": true,
+    "links": {
+      "post": null,
+      "card": null
+    }
+  },
+  {
+    "id": "oleg-2",
+    "name": "Олег · Часть II",
+    "collectionId": "oleg",
+    "status": "released",
+    "cover": null,
+    "description": "Демонстрационная запись.",
+    "gallery": [],
+    "order": 20,
+    "demo": true,
+    "links": {
+      "post": null,
+      "card": null
+    }
+  },
+  {
+    "id": "oleg-3",
+    "name": "Олег · Часть III",
+    "collectionId": "oleg",
+    "status": "development",
+    "cover": null,
+    "description": "Работа над третьей частью продолжается.",
+    "gallery": [],
+    "order": 30,
+    "demo": true,
+    "links": {
+      "post": null,
+      "card": null
+    }
+  },
+  {
+    "id": "solo1",
+    "name": "Самостоятельный бот I",
+    "collectionId": null,
+    "status": "released",
+    "summary": "Самостоятельный проект",
+    "description": "Имя, обложка и описание пока не предоставлены.",
+    "placeholder": "Бот I",
+    "order": 40,
+    "demo": true,
+    "links": {
+      "post": null,
+      "card": null
+    }
+  },
+  {
+    "id": "solo2",
+    "name": "Самостоятельный бот II",
+    "collectionId": null,
+    "status": "released",
+    "summary": "Самостоятельный проект",
+    "description": "Имя, обложка и описание пока не предоставлены.",
+    "placeholder": "Бот II",
+    "order": 50,
+    "demo": true,
+    "links": {
+      "post": null,
+      "card": null
+    }
+  }
+]

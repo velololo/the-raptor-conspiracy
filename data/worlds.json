@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tal",
+    "name": "Талвирим",
+    "kind": "world",
+    "summary": "Авторская вселенная",
+    "description": "Иллюстративный раздел Талвирима. Описание сеттинга и имена персонажей будут добавлены автором.",
+    "status": "Пополняется",
+    "logo": "images/worlds/talvirim/logo.webp",
+    "banner": "images/galleries/talvirim/sea.webp",
+    "theme": "default",
+    "order": 10
+  },
+  {
+    "id": "aegis",
+    "name": "AEGIS",
+    "kind": "world",
+    "summary": "Авторская вселенная · В разработке",
+    "description": "Шесть персонажей с общим лорбуком. Публикация планируется после завершения Талвирима.",
+    "status": "В разработке",
+    "logo": "images/worlds/aegis/logo.webp",
+    "banner": "images/galleries/aegis/scene-b.webp",
+    "theme": "default",
+    "order": 20
+  },
+  {
+    "id": "oleg",
+    "name": "Олег",
+    "kind": "series",
+    "summary": "Один проект · Три части",
+    "description": "Серия сюжетов с Олегом. Третья часть в разработке.",
+    "status": "Пополняется",
+    "logo": null,
+    "banner": null,
+    "theme": "default",
+    "order": 30
+  }
+]
