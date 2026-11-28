@@ -4,10 +4,10 @@
     "name": "Талвирим",
     "kind": "world",
     "summary": "Авторская вселенная",
-    "description": "Иллюстративный раздел Талвирима. Описание сеттинга и имена персонажей будут добавлены автором.",
+    "description": "Тысячелетия назад драконы правили всеми народами континента. Со временем между ними началась борьба за власть, и в конце концов драконы отреклись от неё и разлетелись кто куда.",
     "status": "Пополняется",
     "logo": "images/worlds/talvirim/logo.webp",
-    "banner": "images/galleries/talvirim/sea.webp",
+    "banner": "images/banners/sif.webp",
     "theme": "default",
     "order": 10
   },

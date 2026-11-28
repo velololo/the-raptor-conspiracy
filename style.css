@@ -1094,3 +1094,17 @@ button, a[href] {
 .world-top .back span {
   min-width: 0;
 }
+
+/* v0.4.2 — optional character header and readable long-form lore. */
+.character-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 1;
+  object-fit: cover;
+  border-radius: 5px;
+  margin: 0 0 22px;
+}
+.character-banner[hidden] { display: none; }
+.character-banner + .detail-top { clear: both; }
+.detail-section p { white-space: pre-line; line-height: 1.65; }

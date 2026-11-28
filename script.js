@@ -108,7 +108,7 @@ function makeTile(record, collection, home = false) {
     collection ? preview(record) : showCharacter(record);
   });
   tile.dataset.id = record.id;
-  append(tile,tileArt(record,collection),el('h3','',name(record)),el('p','',collection || home ? text(record.summary) || statuses[record.status] || record.status : statuses[record.status]));
+  append(tile,tileArt(record,collection),el('h3','',name(record)),el('p','',collection || home ? text(record.summary) || statuses[record.status] || record.status : (record.demo ? 'Демонстрационная карточка' : statuses[record.status])));
   return tile;
 }
 function renderHome() {
@@ -138,7 +138,8 @@ function detailTop(record, collection) {
   const src = collection ? imagePath(record.logo) : imagePath(record.cover) || mascots.development;
   const title = el('h2','',name(record)); title.id = 'modalTitle';
   const info = append(el('div'),el('span','status',collection ? record.status : statuses[record.status]),title);
-  if (text(record.description)) info.append(el('p','',record.description));
+  const intro = !collection && (!record.demo || imagePath(record.banner)) && text(record.summary) ? record.summary : record.description;
+  if (text(intro)) info.append(el('p','',intro));
   return append(el('div',`detail-top${src?'':' no-art'}`),src?image(src):null,info);
 }
 function preview(w) {
@@ -163,7 +164,7 @@ function openWorld(w) {
   const list = sorted(characters.filter(c=>visible(c)&&c.collectionId===w.id));
   const tiles = el('div','tiles'); tiles.id='charTiles';
   tiles.append(...(list.length?list.map(c=>makeTile(c,false)):[emptyState('В этом разделе пока нет персонажей.')]));
-  const body = append(el('div','wrap world-body'),sectionTitle(w.kind==='series'?'Части проекта':'Персонажи'),list.some(c=>c.demo)?el('p','sample','Имена и состав карточек демонстрационные. Реальные релизы не подтверждаются этим макетом.'):null,tiles,el('footer','','THE RAPTOR CONSPIRACY · Демонстрационная сборка v0.4.1'));
+  const body = append(el('div','wrap world-body'),sectionTitle(w.kind==='series'?'Части проекта':'Персонажи'),list.some(c=>c.demo)?el('p','sample','В разделе есть демонстрационные карточки; их релизы не подтверждены.'):null,tiles,el('footer','','THE RAPTOR CONSPIRACY · Демонстрационная сборка v0.4.3'));
   world.replaceChildren(top,body); instantScroll(0); back.focus({preventScroll:true});
 }
 function action(c) {
@@ -204,7 +205,9 @@ function gallery(c) {
 }
 function showCharacter(c) {
   const warning = [c.adult===true?'18+':null,stringList(c.warnings)].filter(Boolean).join(' · ');
-  showModal(detailTop(c,false),optionalText('Особенности ролевого опыта',c.experience),optionalText('Предупреждения',warning),optionalText('Теги',stringList(c.tags)),technical(c),action(c),gallery(c),c.demo?el('p','sample','Демонстрационная запись. Реальный релиз не подтверждён.'):null);
+  const banner = imagePath(c.banner) ? image(c.banner,'','character-banner',null) : null;
+  const story = (!c.demo || banner) && text(c.summary) && text(c.description) ? optionalText('О персонаже',c.description) : null;
+  showModal(banner,detailTop(c,false),story,optionalText('Особенности ролевого опыта',c.experience),optionalText('Предупреждения',warning),optionalText('Теги',stringList(c.tags)),technical(c),action(c),gallery(c),c.demo?el('p','sample','Демонстрационная запись. Реальный релиз не подтверждён.'):null);
 }
 
 loadCatalog();
