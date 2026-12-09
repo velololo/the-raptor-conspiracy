@@ -302,12 +302,13 @@
         "alt": ""
       }
     ],
-    "order": 1000,
+    "order": 6,
     "demo": false,
     "links": {
       "post": "https://t.me/The_Raptor_Conspiracy/63",
       "card": "https://t.me/The_Raptor_Conspiracy/63?comment=192"
     },
-    "adult": true
+    "adult": true,
+    "visible": true
   }
 ]
