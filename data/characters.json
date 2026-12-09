@@ -272,12 +272,13 @@
         "alt": ""
       }
     ],
-    "order": 1000,
+    "order": 5,
     "demo": false,
     "links": {
       "post": "https://t.me/The_Raptor_Conspiracy/61",
       "card": "https://t.me/The_Raptor_Conspiracy/61?comment=189"
-    }
+    },
+    "visible": true
   },
   {
     "id": "character-4810e629bf1f",
