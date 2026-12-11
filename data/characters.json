@@ -92,15 +92,19 @@
   },
   {
     "id": "aegis-2",
-    "name": "Персонаж AEGIS B",
+    "name": "Дарио",
     "collectionId": "aegis",
     "status": "development",
-    "cover": "images/covers/aegis-b.webp",
-    "description": "Демонстрационная предварительная карточка.",
+    "cover": "images/covers/aegis-2-60b8dc331052a11a648d7eed.webp",
+    "description": "",
     "gallery": [
       {
         "src": "images/galleries/aegis/scene-b.webp",
-        "alt": "Сюжетная иллюстрация"
+        "alt": ""
+      },
+      {
+        "src": "images/galleries/aegis-2-dadbc3d54dd96ac8fecbbc86.webp",
+        "alt": ""
       }
     ],
     "order": 20,
@@ -108,7 +112,9 @@
     "links": {
       "post": null,
       "card": null
-    }
+    },
+    "summary": "Любит карбонару",
+    "adult": false
   },
   {
     "id": "oleg-1",
@@ -359,5 +365,21 @@
       "card": null
     },
     "visible": true
+  },
+  {
+    "id": "character-9bdb1c3225c9",
+    "name": "Ингрид",
+    "collectionId": "aegis",
+    "status": "development",
+    "summary": "",
+    "description": "",
+    "cover": "images/covers/character-9bdb1c3225c9-82845c3b4d3fd46668c74408.webp",
+    "gallery": [],
+    "order": 1000,
+    "demo": true,
+    "links": {
+      "post": null,
+      "card": null
+    }
   }
 ]
