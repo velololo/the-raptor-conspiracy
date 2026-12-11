@@ -337,5 +337,22 @@
     },
     "visible": true,
     "adult": true
+  },
+  {
+    "id": "character-5d55f1063512",
+    "name": "Мияко",
+    "collectionId": "tal",
+    "status": "development",
+    "summary": "Каково это — добиться власти сплетнями?",
+    "description": "",
+    "cover": "images/covers/character-5d55f1063512-c6edfb72412977ba31e1097c.webp",
+    "gallery": [],
+    "order": 1000,
+    "demo": true,
+    "links": {
+      "post": null,
+      "card": null
+    },
+    "visible": true
   }
 ]
