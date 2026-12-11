@@ -381,5 +381,56 @@
       "post": null,
       "card": null
     }
+  },
+  {
+    "id": "character-d38d57f0142b",
+    "name": "Марина",
+    "collectionId": "aegis",
+    "status": "development",
+    "summary": "Злыдня(не писюкастая)",
+    "description": "",
+    "cover": "images/covers/character-d38d57f0142b-2210a8a9cafce1de5f669dde.webp",
+    "gallery": [],
+    "order": 1000,
+    "demo": true,
+    "links": {
+      "post": null,
+      "card": null
+    },
+    "visible": true
+  },
+  {
+    "id": "character-dcca4a8d4772",
+    "name": "Оскар",
+    "collectionId": "aegis",
+    "status": "development",
+    "summary": "Душнила",
+    "description": "",
+    "cover": "images/covers/character-dcca4a8d4772-808f51130567543fcf9e45db.webp",
+    "gallery": [],
+    "order": 1000,
+    "demo": true,
+    "links": {
+      "post": null,
+      "card": null
+    },
+    "visible": true
+  },
+  {
+    "id": "character-1c3c83b2fcf9",
+    "name": "Микаэль",
+    "collectionId": "aegis",
+    "status": "development",
+    "summary": "Люцифер не дал слова",
+    "description": "",
+    "cover": "images/covers/character-1c3c83b2fcf9-f94e3c59d203de4540191910.webp",
+    "gallery": [],
+    "order": 1000,
+    "demo": true,
+    "links": {
+      "post": null,
+      "card": null
+    },
+    "visible": true
   }
 ]
