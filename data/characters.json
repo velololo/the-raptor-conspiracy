@@ -67,15 +67,19 @@
   },
   {
     "id": "aegis-1",
-    "name": "Персонаж AEGIS A",
+    "name": "Леон",
     "collectionId": "aegis",
     "status": "development",
     "cover": "images/covers/aegis-a.webp",
-    "description": "Демонстрационная предварительная карточка.",
+    "description": "",
     "gallery": [
       {
         "src": "images/galleries/aegis/scene-a.webp",
-        "alt": "Сюжетная иллюстрация"
+        "alt": ""
+      },
+      {
+        "src": "images/galleries/aegis-1-45e5a0ab4d3773e2aebb3329.webp",
+        "alt": ""
       }
     ],
     "order": 10,
@@ -83,7 +87,8 @@
     "links": {
       "post": null,
       "card": null
-    }
+    },
+    "summary": "Не Кеннеди"
   },
   {
     "id": "aegis-2",
