@@ -71,7 +71,7 @@
     "collectionId": "aegis",
     "status": "development",
     "cover": "images/covers/aegis-a.webp",
-    "description": "",
+    "description": "Не Кеннеди",
     "gallery": [
       {
         "src": "images/galleries/aegis/scene-a.webp",
@@ -88,7 +88,7 @@
       "post": null,
       "card": null
     },
-    "summary": "Не Кеннеди"
+    "summary": ""
   },
   {
     "id": "aegis-2",
@@ -96,7 +96,7 @@
     "collectionId": "aegis",
     "status": "development",
     "cover": "images/covers/aegis-2-60b8dc331052a11a648d7eed.webp",
-    "description": "",
+    "description": "Карбонара бой",
     "gallery": [
       {
         "src": "images/galleries/aegis/scene-b.webp",
@@ -113,7 +113,7 @@
       "post": null,
       "card": null
     },
-    "summary": "Любит карбонару",
+    "summary": "",
     "adult": false
   },
   {
@@ -371,8 +371,8 @@
     "name": "Ингрид",
     "collectionId": "aegis",
     "status": "development",
-    "summary": "Иллюзия адекватности",
-    "description": "",
+    "summary": "",
+    "description": "Иллюзия адекватности",
     "cover": "images/covers/character-9bdb1c3225c9-82845c3b4d3fd46668c74408.webp",
     "gallery": [],
     "order": 1000,
@@ -387,8 +387,8 @@
     "name": "Марина",
     "collectionId": "aegis",
     "status": "development",
-    "summary": "Злыдня(не писюкастая)",
-    "description": "",
+    "summary": "",
+    "description": "Злыдня(не писюкастая)2",
     "cover": "images/covers/character-d38d57f0142b-2210a8a9cafce1de5f669dde.webp",
     "gallery": [],
     "order": 1000,
@@ -404,8 +404,8 @@
     "name": "Оскар",
     "collectionId": "aegis",
     "status": "development",
-    "summary": "Душнила",
-    "description": "",
+    "summary": "",
+    "description": "Душнила",
     "cover": "images/covers/character-dcca4a8d4772-808f51130567543fcf9e45db.webp",
     "gallery": [],
     "order": 1000,
@@ -421,8 +421,8 @@
     "name": "Микаэль",
     "collectionId": "aegis",
     "status": "development",
-    "summary": "Люцифер не дал слова",
-    "description": "",
+    "summary": "",
+    "description": "Люцифер не дал слова",
     "cover": "images/covers/character-1c3c83b2fcf9-f94e3c59d203de4540191910.webp",
     "gallery": [],
     "order": 1000,
