@@ -83,7 +83,7 @@
       }
     ],
     "order": 10,
-    "demo": true,
+    "demo": false,
     "links": {
       "post": null,
       "card": null
@@ -108,7 +108,7 @@
       }
     ],
     "order": 20,
-    "demo": true,
+    "demo": false,
     "links": {
       "post": null,
       "card": null
@@ -371,12 +371,12 @@
     "name": "Ингрид",
     "collectionId": "aegis",
     "status": "development",
-    "summary": "",
+    "summary": "Иллюзия адекватности",
     "description": "",
     "cover": "images/covers/character-9bdb1c3225c9-82845c3b4d3fd46668c74408.webp",
     "gallery": [],
     "order": 1000,
-    "demo": true,
+    "demo": false,
     "links": {
       "post": null,
       "card": null
@@ -392,7 +392,7 @@
     "cover": "images/covers/character-d38d57f0142b-2210a8a9cafce1de5f669dde.webp",
     "gallery": [],
     "order": 1000,
-    "demo": true,
+    "demo": false,
     "links": {
       "post": null,
       "card": null
@@ -409,7 +409,7 @@
     "cover": "images/covers/character-dcca4a8d4772-808f51130567543fcf9e45db.webp",
     "gallery": [],
     "order": 1000,
-    "demo": true,
+    "demo": false,
     "links": {
       "post": null,
       "card": null
@@ -426,7 +426,7 @@
     "cover": "images/covers/character-1c3c83b2fcf9-f94e3c59d203de4540191910.webp",
     "gallery": [],
     "order": 1000,
-    "demo": true,
+    "demo": false,
     "links": {
       "post": null,
       "card": null
