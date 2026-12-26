@@ -1,0 +1,57 @@
+[
+  {
+    "id": "gandm",
+    "repo": "GandM",
+    "name": "Garden & Market",
+    "description": "Выращивай урожай, разводи животных и торгуй в собственном магазине.",
+    "order": 10,
+    "visible": true,
+    "sha": "a552eaff2184a8243072a999402cbfd8bd0421f4",
+    "launch": "index",
+    "st": true
+  },
+  {
+    "id": "potatost",
+    "repo": "PotatoST",
+    "name": "Potato",
+    "description": "Чисти картошку, копи крахмал и автоматизируй производство.",
+    "order": 20,
+    "visible": true,
+    "sha": "351d6fb74b0af8540f6b62908b28eb5a783d1274",
+    "launch": "index",
+    "st": true
+  },
+  {
+    "id": "bottlesortst",
+    "repo": "BottleSortST",
+    "name": "Bottle Sort",
+    "description": "Переливай жидкости между колбами, пока в каждой не останется один цвет.",
+    "order": 30,
+    "visible": true,
+    "sha": "07102eb473b6a3aa06c1f4d9844cb8c08118ce4a",
+    "launch": "adapter",
+    "st": true
+  },
+  {
+    "id": "sudokust",
+    "repo": "SudokuST",
+    "name": "Судоку",
+    "description": "Выбери сложность, настрой поле под себя и заполни клетки без повторов.",
+    "order": 40,
+    "visible": true,
+    "sha": "012163b935c90fa3b63c076aecd2186cef656b82",
+    "launch": "adapter",
+    "st": true
+  },
+  {
+    "id": "raptor-s-card-club",
+    "repo": "Raptor-s-Card-Club",
+    "name": "Raptor’s Card Club",
+    "description": "Сыграй против компьютера в дурака, покер, блэкджек или очко.",
+    "order": 50,
+    "visible": true,
+    "sha": "13a6f0e01c61a6b34ec896878e79f162b9072558",
+    "launch": "adapter",
+    "st": true
+  }
+]
