@@ -1,0 +1,15 @@
+[submodule "BottleSortST"]
+	path = games/BottleSortST
+	url = https://github.com/velololo/BottleSortST.git
+[submodule "PotatoST"]
+	path = games/PotatoST
+	url = https://github.com/velololo/PotatoST.git
+[submodule "SudokuST"]
+	path = games/SudokuST
+	url = https://github.com/velololo/SudokuST.git
+[submodule "Raptor-s-Card-Club"]
+	path = games/Raptor-s-Card-Club
+	url = https://github.com/velololo/Raptor-s-Card-Club.git
+[submodule "GandM"]
+	path = games/GandM
+	url = https://github.com/velololo/GandM.git

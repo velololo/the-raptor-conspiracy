@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Игры · The Raptor Conspiracy</title>
+  <style>
+    body { margin:0; background:#101010; color:#e8dfd3; font:16px system-ui }
+    #launch { text-align:center; padding:15vh 16px }
+    #launch a { color:#d3b99a }
+    #launch button { display:block; margin:24px auto; padding:12px 24px; background:#d3b99a; color:#101010; border:none; border-radius:4px; font:inherit; cursor:pointer }
+  </style>
+</head>
+<body>
+  <main id="launch">
+    <a href="./#games">← К играм</a>
+    <button disabled>Загрузка…</button>
+    <p role="status"></p>
+  </main>
+  <script type="module">
+    const id = new URLSearchParams(location.search).get('game');
+    const button = document.querySelector('#launch button');
+    try {
+      let game;
+      if (id === 'Raptor-s-Card-Club') {
+        game = (await import('./games/Raptor-s-Card-Club/club.js')).createClub();
+      } else if (id === 'SudokuST' || id === 'BottleSortST') {
+        const css = document.createElement('link');
+        css.rel = 'stylesheet';
+        css.href = './games/' + id + '/style.css';
+        await new Promise((resolve,reject) => {
+          css.onload = resolve;
+          css.onerror = reject;
+          document.head.append(css);
+        });
+        game = id === 'SudokuST'
+          ? (await import('./games/SudokuST/src/ui/app.js')).createSudokuST()
+          : (await import('./games/BottleSortST/src/ui/game-view.js')).createGameView();
+      } else throw Error('Unknown game');
+      button.disabled = false;
+      button.textContent = 'Продолжить игру';
+      button.onclick = () => game.open(button);
+      await game.open(button);
+    } catch (error) {
+      console.error(error);
+      button.hidden = true;
+      button.style.display = 'none';
+      document.querySelector('#launch p').textContent = 'Не удалось открыть игру. Обнови страницу или вернись в каталог.';
+    }
+  </script>
+</body>
+</html>
