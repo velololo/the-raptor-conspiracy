@@ -24,7 +24,7 @@ button {
 a {
   color: inherit;
 }
-button:focus-visible,a:focus-visible {
+button:focus-visible,a:focus-visible,summary:focus-visible {
   outline: 2px solid #edc69c;
   outline-offset: 5px;
 }
@@ -1070,7 +1070,7 @@ html {
 }
 
 /* v0.4.1 — suppress browser tap flash, retain keyboard focus and desktop hover. */
-button, a[href] {
+button, a[href], summary {
   -webkit-tap-highlight-color: transparent;
 }
 .tile {

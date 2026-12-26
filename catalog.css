@@ -1,6 +1,8 @@
 .catalog > summary {
   list-style: none;
   cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
   min-height: 64px;
   margin: 0;
   gap: 12px;
