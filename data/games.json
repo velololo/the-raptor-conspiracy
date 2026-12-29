@@ -16,7 +16,7 @@
     "name": "Potato",
     "description": "Чисти картошку, копи крахмал и автоматизируй производство.",
     "order": 20,
-    "visible": true,
+    "visible": false,
     "sha": "351d6fb74b0af8540f6b62908b28eb5a783d1274",
     "launch": "index",
     "st": true
@@ -38,7 +38,7 @@
     "name": "Судоку",
     "description": "Выбери сложность, настрой поле под себя и заполни клетки без повторов.",
     "order": 40,
-    "visible": true,
+    "visible": false,
     "sha": "012163b935c90fa3b63c076aecd2186cef656b82",
     "launch": "adapter",
     "st": true
@@ -49,7 +49,7 @@
     "name": "Raptor’s Card Club",
     "description": "Сыграй против компьютера в дурака, покер, блэкджек или очко.",
     "order": 50,
-    "visible": true,
+    "visible": false,
     "sha": "13a6f0e01c61a6b34ec896878e79f162b9072558",
     "launch": "adapter",
     "st": true
