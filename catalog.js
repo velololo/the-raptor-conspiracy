@@ -44,7 +44,9 @@ function saveControl(card) {
 async function renderGames() {
   const list = document.getElementById('gameList');
   try {
-    const response = await fetch('data/games.json');
+    const url = new URL('data/games.json', document.baseURI);
+    url.searchParams.set('v', Date.now().toString());
+    const response = await fetch(url, { cache: 'no-store' });
     if (!response.ok) throw Error('HTTP '+response.status);
     const games = await response.json();
     if (!Array.isArray(games)) throw Error('Invalid game catalog');

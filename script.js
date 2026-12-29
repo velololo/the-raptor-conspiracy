@@ -76,7 +76,9 @@ function validate(collections, entries) {
   }
 }
 async function readJson(path) {
-  const response = await fetch(path);
+  const url = new URL(path, document.baseURI);
+  url.searchParams.set('v', Date.now().toString());
+  const response = await fetch(url, { cache: 'no-store' });
   if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
   try { return await response.json(); } catch { throw new Error(`${path}: ошибка синтаксиса JSON.`); }
 }
