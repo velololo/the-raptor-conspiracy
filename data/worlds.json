@@ -19,7 +19,7 @@
     "description": "Шесть персонажей с общим лорбуком. Публикация планируется после завершения Талвирима.",
     "status": "В разработке",
     "logo": "images/worlds/aegis/logo.webp",
-    "banner": "images/galleries/aegis/scene-b.webp",
+    "banner": "images/banners/aegis.webp",
     "theme": "default",
     "order": 20
   },
@@ -31,7 +31,7 @@
     "description": "Серия сюжетов с Олегом. Третья часть в разработке.",
     "status": "Пополняется",
     "logo": null,
-    "banner": null,
+    "banner": "images/banners/oleg.webp",
     "theme": "default",
     "order": 30
   }
