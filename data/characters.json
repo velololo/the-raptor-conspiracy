@@ -212,7 +212,7 @@
       "post": "https://t.me/The_Raptor_Conspiracy/46",
       "card": "https://t.me/The_Raptor_Conspiracy/46?comment=124"
     },
-    "cover": "images/covers/vita-iwb.webp",
+    "cover": "images/covers/vita-iwb-thumbnail.webp",
     "gallery": [
       {
         "src": "images/galleries/vita-iwb/morty.webp",
@@ -238,7 +238,8 @@
     ],
     "technical": {
       "lorebook": "Вшит"
-    }
+    },
+    "detailCover": "images/covers/vita-iwb.webp"
   },
   {
     "id": "character-41fff9eb9192",

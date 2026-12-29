@@ -1109,5 +1109,3 @@ button, a[href], summary {
 .character-banner + .detail-top { clear: both; }
 .detail-section p { white-space: pre-line; line-height: 1.65; }
 
-/* Vita portrait: crop out empty space above the face in the square tile. */
-#worldTiles .tile[data-id="solo2"] .art img { object-position: 50% 85%; }

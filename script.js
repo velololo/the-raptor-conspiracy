@@ -60,7 +60,7 @@ function validate(collections, entries) {
     if (record.visible !== undefined && typeof record.visible !== 'boolean') throw new Error(`${record.id}: visible должен быть true или false.`);
     if (record.order !== undefined && !Number.isFinite(record.order)) throw new Error(`${record.id}: order должен быть числом.`);
     for (const field of ['name','summary','description','placeholder','experience']) if (record[field] != null && typeof record[field] !== 'string') throw new Error(`${record.id}: ${field} должен быть текстом.`);
-    for (const field of ['logo','banner','cover']) if (record[field] != null && !imagePath(record[field])) console.warn(`${record.id}: неверный путь ${field}, используется заглушка.`);
+    for (const field of ['logo','banner','cover','detailCover']) if (record[field] != null && !imagePath(record[field])) console.warn(`${record.id}: неверный путь ${field}, используется заглушка.`);
   }
   for (const w of collections) {
     common(w, 'Коллекция'); collectionIds.add(w.id);
@@ -137,7 +137,7 @@ modal.addEventListener('close',() => {
 modal.addEventListener('click',e => { if (e.target === modal) { const r=modal.getBoundingClientRect(); if (e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom) modal.close(); } });
 modal.addEventListener('cancel',e => { if ($('#large')?.classList.contains('on')) { e.preventDefault(); hideLarge(); } });
 function detailTop(record, collection) {
-  const src = collection ? imagePath(record.logo) : imagePath(record.cover) || mascots.development;
+  const src = collection ? imagePath(record.logo) : imagePath(record.detailCover) || imagePath(record.cover) || mascots.development;
   const title = el('h2','',name(record)); title.id = 'modalTitle';
   const info = append(el('div'),el('span','status',collection ? record.status : statuses[record.status]),title);
   const intro = !collection && (!record.demo || imagePath(record.banner)) && text(record.summary) ? record.summary : record.description;
